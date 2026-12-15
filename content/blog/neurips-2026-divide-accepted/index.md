@@ -4,7 +4,7 @@ date: 2026-09-02
 summary: "Our work on stable local calibration via discrete representations was accepted at NeurIPS 2026."
 clickable: true
 ---
-“[**Divide et Calibra: Multiclass Local Calibration via Vector Quantization**]([https://arxiv.org/abs/2605.21060])” was accepted at **NeurIPS 2026**.
+“[**Divide et Calibra: Multiclass Local Calibration via Vector Quantization**](https://arxiv.org/abs/2605.21060)” was accepted at **NeurIPS 2026**.
 
 
 ## Abstract
