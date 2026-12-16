@@ -53,10 +53,10 @@ links:
     label: Email
 
 interests:
-  - Uncertainty Quantification
-  - Probabilistic Calibration
-  - Reliable AI & LLM Evaluation
   - Deep Learning
+  - Uncertainty Quantification
+  - Reliable AI & LLM Evaluation
+  - Probabilistic Calibration
   - Human-AI Decision Making
 
 # Education is intentionally omitted from the website and kept in the CV.
