@@ -33,7 +33,7 @@ sections:
   - block: collection
     id: papers
     content:
-      title: Publications
+      title: Selected Publications
       text: ''
       filters:
         folders:
@@ -42,7 +42,7 @@ sections:
       archive:
         enable: true
         link: /publications/
-        text: See all publications
+        text: See all my papers
     design:
       view: citation
 
