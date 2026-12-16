@@ -11,4 +11,4 @@ banner:
   image: ''
 ---
 
-See my full publication list on [<u>Google Scholar</u>](https://scholar.google.com/citations?user=jQ9hpicAAAAJ&hl=it&oi=ao).
+Check out also my [<u>Google Scholar</u>](https://scholar.google.com/citations?user=jQ9hpicAAAAJ&hl=it&oi=ao).
